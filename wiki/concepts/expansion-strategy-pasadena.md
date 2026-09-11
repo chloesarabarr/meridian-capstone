@@ -1,0 +1,37 @@
+# Expansion strategy & the Pasadena decision
+
+## Core ask
+
+Build a dashboard showing sales performance by store and category so
+leadership can decide where to open the next location.
+
+## The Pasadena question
+
+Leadership already considers Pasadena the "obvious" next site, but
+wants data to back that call up before committing — the dashboard's
+real job is to validate or challenge a decision that's already
+leaning one way.
+
+## Why now
+
+Growth has been good but uneven: some stores took off immediately,
+others have been slower to find their footing. Leadership has been
+making expansion calls on instinct and a spreadsheet and wants a
+clearer, evidence-based picture before the next round.
+
+## A tension worth naming
+
+Meridian's growth to date has been opportunistic — taking over leases
+vacated by other chains in neighborhoods judged underserved — rather
+than driven by the kind of store/category performance data this
+engagement is meant to produce. Worth probing whether "data-backed"
+means validating instinct or genuinely being willing to reconsider
+Pasadena.
+
+## Related pages
+
+- [Meridian Markets](../entities/meridian-markets.md)
+- [Dana Okafor](../entities/dana-okafor.md)
+- [Cost pressures](cost-pressures.md)
+- [POS migration](pos-migration.md)
+- [Open questions](../open-questions.md)
