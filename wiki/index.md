@@ -8,6 +8,9 @@ Catalog of every page in this wiki, grouped by category. See
 - [Client brief](sources/client-brief.md) — the engagement's founding
   document: who Meridian is, what they want, what data exists, and the
   NDA terms.
+- [ICSC: grocery formats & investment](sources/icsc-grocery-formats-2026.md)
+  — external industry trade-press article on grocery sector format
+  shifts, expansion, and investment trends (no local `raw/` copy).
 
 ## Entities
 
@@ -29,6 +32,9 @@ Catalog of every page in this wiki, grouped by category. See
   goal against what data is actually available to analyze it.
 - [POS migration](concepts/pos-migration.md) — the spring 2026 system
   change and its implications for the 3-year transaction history.
+- [Grocery industry trends](concepts/grocery-industry-trends.md) —
+  external benchmarking: specialty vs. traditional grocer performance,
+  format shifts, and what investors expect from an anchor site.
 
 ## Open questions
 

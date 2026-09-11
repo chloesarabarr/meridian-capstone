@@ -18,3 +18,22 @@ No data files were ingested — none exist in the repo yet. Purpose:
 prepare for the Meridian stakeholder interview and seed the persistent
 capstone knowledge base per
 `docs/superpowers/specs/2026-09-11-research-wiki-design.md`.
+
+## 2026-09-11 — Ingest: ICSC grocery formats article
+
+Ingested an external industry article (not a `raw/` file — cited
+directly by URL, no NDA concern as it's public trade press). Created:
+
+- `wiki/sources/icsc-grocery-formats-2026.md`
+- `wiki/concepts/grocery-industry-trends.md`
+
+Updated:
+
+- `wiki/concepts/expansion-strategy-pasadena.md` — added an "Industry
+  context raises the bar" section linking anchor-quality investment
+  trends to the Pasadena decision.
+- `wiki/open-questions.md` — added interview questions 9 and 10 on
+  competitive positioning and anchor-site quality.
+- `wiki/index.md` — cataloged the two new pages.
+
+No contradictions found with existing pages.

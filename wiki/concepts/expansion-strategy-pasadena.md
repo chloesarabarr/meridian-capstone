@@ -28,10 +28,21 @@ engagement is meant to produce. Worth probing whether "data-backed"
 means validating instinct or genuinely being willing to reconsider
 Pasadena.
 
+## Industry context raises the bar
+
+Per [industry trends](grocery-industry-trends.md), investors are
+increasingly scrutinizing anchor quality rather than treating any
+grocery store as an equally good anchor — investment in
+grocery-anchored centers is up 42% YoY, but on stricter terms. That
+suggests "is Pasadena data-backed" may need to answer more than
+"will this store perform" — also whether it's a strong anchor site by
+current market standards, not just a good in-house pick.
+
 ## Related pages
 
 - [Meridian Markets](../entities/meridian-markets.md)
 - [Dana Okafor](../entities/dana-okafor.md)
 - [Cost pressures](cost-pressures.md)
 - [POS migration](pos-migration.md)
+- [Grocery industry trends](grocery-industry-trends.md)
 - [Open questions](../open-questions.md)

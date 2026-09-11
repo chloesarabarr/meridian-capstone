@@ -35,6 +35,16 @@ the answer instead.
    once the NDA is signed. See [Marcus (IT)](entities/marcus-it.md).
 8. **Status: Open.** Beyond the 3-week preliminary board update, what
    does Dana want to see at each stage of the 8-week engagement?
+9. **Status: Open.** How does Dana see Meridian's competitive position
+   given the industry split between specialty grocers gaining share
+   (e.g. Trader Joe's) and traditional grocers pulling back (e.g.
+   Publix, Safeway)? See
+   [Grocery industry trends](concepts/grocery-industry-trends.md).
+10. **Status: Open.** What specifically makes Meridian confident
+    Pasadena would be a strong anchor site, given investors are now
+    scrutinizing anchor quality rather than treating any grocery
+    store as equivalent? See
+    [Grocery industry trends](concepts/grocery-industry-trends.md).
 
 ## Hypotheses to test
 
