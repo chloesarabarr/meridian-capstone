@@ -50,6 +50,10 @@ Catalog of every page in this wiki, grouped by category. See
   — same-market competitive context: Bristol Farms as Meridian's
   closest structural comparable, and its concurrent urban-expansion
   move.
+- [Where specialty grocers are opening](concepts/specialty-grocer-expansion-geography.md)
+  — cross-source synthesis on specialty-grocer expansion geography and
+  format, answering a direct question; separates sourced claims from
+  an original conclusion.
 
 ## Open questions
 

@@ -1,5 +1,13 @@
 # Research Wiki Implementation Plan
 
+**Status: Complete.** All 7 tasks below were executed and committed on
+2026-09-11 (`8108c0c`). Checkboxes reflect that. This plan's scope was
+always limited to the first ingest (the client brief) — later ingests
+(ICSC, two JLL trackers, a Hoodline article, and one cross-source
+synthesis page) happened in subsequent sessions without a new spec/plan
+cycle, following the manual ingest procedure `wiki/CLAUDE.md` documents.
+Those are tracked in `wiki/log.md`, not as tasks here.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Stand up `wiki/` (schema layer + first content pass ingesting `raw/client-brief.md`) so it's ready to use for Meridian stakeholder-interview prep and to keep growing across the remaining three workshops.
@@ -28,7 +36,7 @@
 **Interfaces:**
 - Produces: the allowlist and page/index/log conventions every later task (and every future ingest) must follow. No other task depends on any symbol from this one beyond "the rules exist and are readable."
 
-- [ ] **Step 1: Write the file**
+- [x] **Step 1: Write the file**
 
 ```markdown
 # Wiki maintenance guide
@@ -115,12 +123,12 @@ but not updated), and `open-questions.md` entries a later source already
 answered. Log the pass in `log.md` even if nothing changed.
 ```
 
-- [ ] **Step 2: Verify the allowlist and forbidden list are both present**
+- [x] **Step 2: Verify the allowlist and forbidden list are both present**
 
 Run: `grep -c "raw/client-brief.md" wiki/CLAUDE.md && grep -c "Never add" wiki/CLAUDE.md`
 Expected: both commands print a number ≥ 1 (no error, no empty output).
 
-- [ ] **Step 3: How you check it**
+- [x] **Step 3: How you check it**
 
 Open `wiki/CLAUDE.md` and confirm: the allowlist names only
 `raw/client-brief.md` as ingestable today, the forbidden list names raw
@@ -138,7 +146,7 @@ steps in the spec's "Ingest procedure" section.
 - Consumes: `raw/client-brief.md` (read-only).
 - Produces: the page later tasks link to as `../sources/client-brief.md`.
 
-- [ ] **Step 1: Write the file**
+- [x] **Step 1: Write the file**
 
 ```markdown
 # Source: Client brief (Meridian Markets)
@@ -196,12 +204,12 @@ built, what data exists, and the non-negotiable data-handling terms.
 - [Open questions](../open-questions.md)
 ```
 
-- [ ] **Step 2: Verify the file links back to the raw source and forward to every entity/concept page**
+- [x] **Step 2: Verify the file links back to the raw source and forward to every entity/concept page**
 
 Run: `grep -c "raw/client-brief.md" wiki/sources/client-brief.md && for f in dana-okafor marcus-it meridian-markets; do test -f wiki/entities/$f.md || echo "MISSING entities/$f.md (created in Task 3)"; done`
 Expected: the grep prints a count ≥ 1; the loop prints nothing yet (those files don't exist until Task 3 — that's expected at this point, just confirming the target names match).
 
-- [ ] **Step 3: How you check it**
+- [x] **Step 3: How you check it**
 
 Read the page against `raw/client-brief.md` — every bullet under "Key
 facts" should be traceable to a specific line in the brief, with nothing
@@ -220,7 +228,7 @@ invented.
 - Consumes: `raw/client-brief.md`; links to `../concepts/*.md` (created in Task 4) and `../open-questions.md` (created in Task 5).
 - Produces: pages later linked from `index.md` (Task 6) as `entities/dana-okafor.md`, `entities/marcus-it.md`, `entities/meridian-markets.md`.
 
-- [ ] **Step 1: Write `wiki/entities/dana-okafor.md`**
+- [x] **Step 1: Write `wiki/entities/dana-okafor.md`**
 
 ```markdown
 # Dana Okafor
@@ -265,7 +273,7 @@ addressed to her.
 - [Loyalty program](../concepts/loyalty-program.md)
 ```
 
-- [ ] **Step 2: Write `wiki/entities/marcus-it.md`**
+- [x] **Step 2: Write `wiki/entities/marcus-it.md`**
 
 ```markdown
 # Marcus (IT)
@@ -296,7 +304,7 @@ is signed," so this is gated on the NDA being executed first.
 - [POS migration](../concepts/pos-migration.md)
 ```
 
-- [ ] **Step 3: Write `wiki/entities/meridian-markets.md`**
+- [x] **Step 3: Write `wiki/entities/meridian-markets.md`**
 
 ```markdown
 # Meridian Markets
@@ -332,12 +340,12 @@ leadership-favored candidate, pending data support.
 - [Cost pressures](../concepts/cost-pressures.md)
 ```
 
-- [ ] **Step 4: Verify all three files exist and cross-link correctly**
+- [x] **Step 4: Verify all three files exist and cross-link correctly**
 
 Run: `for f in dana-okafor marcus-it meridian-markets; do test -f wiki/entities/$f.md && echo "OK $f"; done`
 Expected: prints `OK dana-okafor`, `OK marcus-it`, `OK meridian-markets`.
 
-- [ ] **Step 5: How you check it**
+- [x] **Step 5: How you check it**
 
 Open each file and confirm every claim traces to the brief (nothing
 about Marcus is invented beyond what "ask for Marcus" implies), and that
@@ -358,7 +366,7 @@ page.
 - Consumes: `raw/client-brief.md`, `docs/data-handling-checklist.md` (read-only, cited not modified); links to `../entities/*.md` (Task 3) and `../open-questions.md` (Task 5).
 - Produces: pages later linked from `index.md` (Task 6) as `concepts/<slug>.md`.
 
-- [ ] **Step 1: Write `wiki/concepts/expansion-strategy-pasadena.md`**
+- [x] **Step 1: Write `wiki/concepts/expansion-strategy-pasadena.md`**
 
 ```markdown
 # Expansion strategy & the Pasadena decision
@@ -400,7 +408,7 @@ Pasadena.
 - [Open questions](../open-questions.md)
 ```
 
-- [ ] **Step 2: Write `wiki/concepts/loyalty-program.md`**
+- [x] **Step 2: Write `wiki/concepts/loyalty-program.md`**
 
 ```markdown
 # Loyalty program
@@ -434,7 +442,7 @@ what the client says about it in cleared documents like the brief.
 - [Open questions](../open-questions.md)
 ```
 
-- [ ] **Step 3: Write `wiki/concepts/cost-pressures.md`**
+- [x] **Step 3: Write `wiki/concepts/cost-pressures.md`**
 
 ```markdown
 # Cost pressures
@@ -461,7 +469,7 @@ drivers.
 - [Open questions](../open-questions.md)
 ```
 
-- [ ] **Step 4: Write `wiki/concepts/pos-migration.md`**
+- [x] **Step 4: Write `wiki/concepts/pos-migration.md`**
 
 ```markdown
 # POS migration
@@ -488,17 +496,17 @@ tier in
 - [Open questions](../open-questions.md)
 ```
 
-- [ ] **Step 5: Verify all four files exist**
+- [x] **Step 5: Verify all four files exist**
 
 Run: `for f in expansion-strategy-pasadena loyalty-program cost-pressures pos-migration; do test -f wiki/concepts/$f.md && echo "OK $f"; done`
 Expected: prints `OK` for all four slugs.
 
-- [ ] **Step 6: Verify the NDA-restricted pages actually cite the checklist**
+- [x] **Step 6: Verify the NDA-restricted pages actually cite the checklist**
 
 Run: `grep -l "data-handling-checklist.md" wiki/concepts/loyalty-program.md wiki/concepts/cost-pressures.md wiki/concepts/pos-migration.md`
 Expected: lists all three filenames, one per line.
 
-- [ ] **Step 7: How you check it**
+- [x] **Step 7: How you check it**
 
 Open each page and confirm no page states or implies specific loyalty
 or labor data values (only that such data exists and is restricted) —
@@ -515,7 +523,7 @@ that would violate the constraint this whole design exists to satisfy.
 - Consumes: `raw/client-brief.md`, `docs/data-handling-checklist.md` (for the existing raw-POS open question).
 - Produces: the page every entity/concept page above links to as `../open-questions.md`; this is the interview question list.
 
-- [ ] **Step 1: Write the file**
+- [x] **Step 1: Write the file**
 
 ```markdown
 # Open questions
@@ -568,12 +576,12 @@ the answer instead.
    not accounted for.
 ```
 
-- [ ] **Step 2: Verify both sections exist and every question/hypothesis is marked with a status**
+- [x] **Step 2: Verify both sections exist and every question/hypothesis is marked with a status**
 
 Run: `grep -c "^## Interview questions" wiki/open-questions.md && grep -c "^## Hypotheses to test" wiki/open-questions.md && grep -c "Status: Open" wiki/open-questions.md`
 Expected: first two commands print `1`; the third prints `11` (8 questions + 3 hypotheses).
 
-- [ ] **Step 3: How you check it**
+- [x] **Step 3: How you check it**
 
 Read through the list as if you were about to walk into the interview —
 each entry should be something you'd genuinely want answered, not
@@ -591,7 +599,7 @@ this page gets linked from everywhere else.
 - Consumes: every page created in Tasks 1–5 (needs them all to exist first).
 - Produces: the single entry point for browsing the wiki.
 
-- [ ] **Step 1: Write the file**
+- [x] **Step 1: Write the file**
 
 ```markdown
 # Wiki index
@@ -632,7 +640,7 @@ Catalog of every page in this wiki, grouped by category. See
   working hypotheses to confirm or kill.
 ```
 
-- [ ] **Step 2: Verify every linked file actually exists**
+- [x] **Step 2: Verify every linked file actually exists**
 
 Run:
 ```bash
@@ -646,7 +654,7 @@ Expected: every line prints `OK <path>` — no `MISSING` lines. If any
 print `MISSING`, the earlier task that was supposed to create that file
 didn't, or the link path/slug doesn't match — fix before continuing.
 
-- [ ] **Step 3: How you check it**
+- [x] **Step 3: How you check it**
 
 Open `wiki/index.md` and click through every link (or just eyeball
 against the `wiki/` directory listing) — confirm the one-sentence
@@ -663,7 +671,7 @@ summaries match what each page actually says.
 - Consumes: nothing new — this records that Tasks 1–6 happened.
 - Produces: nothing further downstream; this is the last task.
 
-- [ ] **Step 1: Write the file**
+- [x] **Step 1: Write the file**
 
 ```markdown
 # Wiki log
@@ -688,17 +696,17 @@ capstone knowledge base per
 `docs/superpowers/specs/2026-09-11-research-wiki-design.md`.
 ```
 
-- [ ] **Step 2: Verify the log has exactly one entry so far**
+- [x] **Step 2: Verify the log has exactly one entry so far**
 
 Run: `grep -c "^## " wiki/log.md`
 Expected: `1`.
 
-- [ ] **Step 3: How you check it**
+- [x] **Step 3: How you check it**
 
 Confirm the date matches today and the file list matches what Tasks 1–6
 actually created (run `find wiki -type f | sort` and compare).
 
-- [ ] **Step 4: Stage and commit everything at once**
+- [x] **Step 4: Stage and commit everything at once**
 
 ```bash
 git add wiki/ docs/superpowers/specs/2026-09-11-research-wiki-design.md docs/superpowers/plans/2026-09-11-research-wiki.md

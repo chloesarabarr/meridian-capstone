@@ -72,3 +72,22 @@ Updated:
 No contradictions found with existing pages. One internal cross-check
 noted above (JLL's two editions show vacancy loosening slightly, 3.5%
 → 4.0%, year over year — a trend, not a contradiction).
+
+## 2026-09-17 — Query: where are specialty grocers opening
+
+Not a new ingest — synthesized an answer to a direct question from
+sources already in the wiki (JLL x2, ICSC, Hoodline) and filed it as a
+standing page rather than leaving it only in chat. Created:
+
+- `wiki/concepts/specialty-grocer-expansion-geography.md` — per-claim
+  citations back to existing source pages, plus one explicitly labeled
+  original conclusion (a Southeast/high-volume vs. single-market/
+  specialty expansion pattern) not stated by any source.
+
+Updated:
+
+- `wiki/index.md` — cataloged the new page.
+
+Noted one unresolved inconsistency across sources (three different
+Aldi store-count figures for overlapping periods) rather than
+reconciling it — flagged on the new page itself.
