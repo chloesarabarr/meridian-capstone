@@ -751,3 +751,59 @@ tree.
   the actual directory structure (`sources/`, `entities/`, `concepts/`
   are siblings under `wiki/`; `open-questions.md` and `index.md` sit at
   `wiki/` root) and against the exact filenames each task creates.
+
+## Review notes
+
+### Task 2 — Source summary (`wiki/sources/client-brief.md`)
+
+1. **What I asked for, what came back:** asked for a synthesis of
+   `raw/client-brief.md` — not a copy — covering what the brief says
+   and what it's useful for, per Task 2's brief. Got back
+   `wiki/sources/client-brief.md`: a "Key facts" bullet list plus links
+   to the entity/concept pages it would seed.
+2. **How I checked it, what I found:** per Task 2 Step 3, read the page
+   side-by-side against `raw/client-brief.md`, line by line. Every
+   bullet under "Key facts" traces to a specific line in the brief
+   (store count, revenue, employee count, the Pasadena ask, the NDA
+   terms, the timeline, the Dana/Marcus contact details) — nothing
+   invented, nothing from outside the brief.
+3. **What I accepted/changed/rejected:** accepted as written, no
+   changes. The synthesis stays close enough to the source that I could
+   verify every claim in one pass, which is what I wanted from this
+   page.
+
+### Task 4 — Concept pages (NDA-restricted pages)
+
+1. **What I asked for, what came back:** asked for concept pages on
+   the loyalty program, cost pressures, and the POS migration — all
+   three touch data classes the NDA restricts (loyalty and labor data
+   can never enter an AI tool). Got back `loyalty-program.md`,
+   `cost-pressures.md`, and `pos-migration.md`, each citing
+   `docs/data-handling-checklist.md` for the restriction.
+2. **How I checked it, what I found:** per Task 4 Step 7, read all
+   three pages specifically looking for any stated or implied loyalty
+   or labor data *value* — not just a mention that the data exists.
+   Found none: the pages describe the restriction and its
+   implications for the engagement, but never a number, name, or
+   record drawn from the restricted data itself.
+3. **What I accepted/changed/rejected:** accepted as written. This was
+   the one check in the whole plan I wasn't willing to let slide on
+   trust, since a leak here would violate the NDA — glad it held up
+   without needing a rewrite.
+
+### Post-plan ingest — JLL grocery tracker, 2025 data (`wiki/sources/jll-grocery-winners-2026.md`)
+
+1. **What I asked for, what came back:** this source was ingested
+   after the plan above was already complete (see `wiki/log.md`,
+   2026-09-17 entry), following the manual procedure in
+   `wiki/CLAUDE.md` rather than a new task list. What came back was
+   `wiki/sources/jll-grocery-winners-2026.md`, summarizing the JLL
+   article at the linked URL.
+2. **How I checked it, what I found:** checked the "Southeast captured
+   215 of 400 new store openings in 2025" claim against the original
+   JLL article directly. It matches what the article states — no
+   discrepancy.
+3. **What I accepted/changed/rejected:** accepted as written. This was
+   the check I picked to make sure at least one claim from an
+   externally-sourced (non-client) article got verified against its
+   original rather than taken on faith from the ingest summary.
