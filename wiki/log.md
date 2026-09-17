@@ -37,3 +37,38 @@ Updated:
 - `wiki/index.md` — cataloged the two new pages.
 
 No contradictions found with existing pages.
+
+## 2026-09-17 — Ingest: two JLL grocery trackers and a Bristol Farms/Erewhon article
+
+Ingested three more external sources (all cited by URL, no `raw/`
+copies — same treatment as the ICSC article; none are client data, so
+no NDA/allowlist concerns). Created:
+
+- `wiki/sources/jll-grocery-tracker-2025.md` (JLL, Feb 2025, 2024 data)
+- `wiki/sources/jll-grocery-winners-2026.md` (JLL, Feb 2026, 2025 data)
+- `wiki/sources/hoodline-bristol-farms-erewhon-2026.md` (LA trade press,
+  Mar 2026)
+- `wiki/concepts/la-specialty-grocery-competition.md` — new concept page
+  on same-market competitors, centered on Bristol Farms as Meridian's
+  closest structural comparable.
+
+Updated:
+
+- `wiki/concepts/grocery-industry-trends.md` — added year-over-year
+  real-estate tightening data and a private-label acceleration section;
+  cross-checked the ~$11B/+42% 2025 investment figure against the ICSC
+  article (matches — likely shared underlying data, not independent
+  corroboration, noted as such).
+- `wiki/concepts/expansion-strategy-pasadena.md` — added a section on
+  Bristol Farms' concurrent Hollywood expansion as a live, same-market
+  precedent for the kind of move Pasadena represents.
+- `wiki/open-questions.md` — added interview questions 11–12 (Meridian's
+  named competitors and prepared-foods pricing; awareness of Bristol
+  Farms' Hollywood move) and hypothesis 4 (prepared-foods pricing tier
+  vs. Bristol Farms/Erewhon).
+- `wiki/index.md` — cataloged the three new source pages and the new
+  concept page.
+
+No contradictions found with existing pages. One internal cross-check
+noted above (JLL's two editions show vacancy loosening slightly, 3.5%
+→ 4.0%, year over year — a trend, not a contradiction).

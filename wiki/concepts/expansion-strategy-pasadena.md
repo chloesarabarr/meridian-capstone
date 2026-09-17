@@ -38,6 +38,16 @@ suggests "is Pasadena data-backed" may need to answer more than
 "will this store perform" — also whether it's a strong anchor site by
 current market standards, not just a good in-house pick.
 
+## A live comparable: Bristol Farms' Hollywood move
+
+Per [LA specialty grocery competition](la-specialty-grocery-competition.md),
+Bristol Farms — a near-identical specialty grocer by store count and
+positioning — is opening its 14th store in Hollywood (mid-April 2026)
+as its own move from affluent-suburb strongholds into a more urban
+site. It's a real-time, same-market precedent for exactly the kind of
+expansion decision Pasadena represents, and worth asking Dana whether
+Meridian is tracking it.
+
 ## Related pages
 
 - [Meridian Markets](../entities/meridian-markets.md)
@@ -45,4 +55,5 @@ current market standards, not just a good in-house pick.
 - [Cost pressures](cost-pressures.md)
 - [POS migration](pos-migration.md)
 - [Grocery industry trends](grocery-industry-trends.md)
+- [LA specialty grocery competition](la-specialty-grocery-competition.md)
 - [Open questions](../open-questions.md)

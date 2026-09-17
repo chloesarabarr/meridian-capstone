@@ -11,6 +11,16 @@ Catalog of every page in this wiki, grouped by category. See
 - [ICSC: grocery formats & investment](sources/icsc-grocery-formats-2026.md)
   — external industry trade-press article on grocery sector format
   shifts, expansion, and investment trends (no local `raw/` copy).
+- [JLL grocery tracker, 2024 data](sources/jll-grocery-tracker-2025.md)
+  — JLL real-estate research on grocery-anchored fundamentals and
+  sector trends, published Feb 2025 (no local `raw/` copy).
+- [JLL grocery tracker, 2025 data](sources/jll-grocery-winners-2026.md)
+  — JLL's follow-up tracker on value/format/location as the axes of
+  grocery "winners," published Feb 2026 (no local `raw/` copy).
+- [Bristol Farms vs. Erewhon](sources/hoodline-bristol-farms-erewhon-2026.md)
+  — LA trade-press piece on a close, same-market specialty-grocer
+  competitor's positioning and urban-expansion move (no local `raw/`
+  copy).
 
 ## Entities
 
@@ -34,7 +44,12 @@ Catalog of every page in this wiki, grouped by category. See
   change and its implications for the 3-year transaction history.
 - [Grocery industry trends](concepts/grocery-industry-trends.md) —
   external benchmarking: specialty vs. traditional grocer performance,
-  format shifts, and what investors expect from an anchor site.
+  format shifts, real estate fundamentals, and what investors expect
+  from an anchor site.
+- [LA specialty grocery competition](concepts/la-specialty-grocery-competition.md)
+  — same-market competitive context: Bristol Farms as Meridian's
+  closest structural comparable, and its concurrent urban-expansion
+  move.
 
 ## Open questions
 

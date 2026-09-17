@@ -45,6 +45,15 @@ the answer instead.
     scrutinizing anchor quality rather than treating any grocery
     store as equivalent? See
     [Grocery industry trends](concepts/grocery-industry-trends.md).
+11. **Status: Open.** Who does Meridian consider its direct
+    competitors, and how does it price/position prepared foods
+    relative to them? Bristol Farms is doing this explicitly against
+    Erewhon in the same market. See
+    [LA specialty grocery competition](concepts/la-specialty-grocery-competition.md).
+12. **Status: Open.** Is Meridian tracking Bristol Farms' concurrent
+    move from affluent-suburb stores into a new urban site (Hollywood,
+    April 2026) as a precedent or signal for the Pasadena decision? See
+    [Expansion strategy & Pasadena](concepts/expansion-strategy-pasadena.md).
 
 ## Hypotheses to test
 
@@ -56,3 +65,8 @@ the answer instead.
 3. **Status: Open.** The ~40,000 loyalty members are concentrated in a
    subset of stores, which could bias customer-behavior conclusions if
    not accounted for.
+4. **Status: Open.** Meridian's prepared-foods program is priced closer
+   to a value-oriented specialty competitor (like Bristol Farms) than a
+   premium one (like Erewhon), consistent with its own smaller-footprint,
+   value-adjacent positioning — untested against any of Meridian's
+   actual pricing data.
